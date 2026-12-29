@@ -3,7 +3,8 @@
   "private": true,
   "description": "Jasna-LTX static site + Pages Functions API",
   "scripts": {
-    "deploy": "wrangler pages deploy . --project-name=jasna-ltx --branch=main"
+    "deploy": "wrangler pages deploy . --project-name=jasna-ltx --branch=main",
+    "build": "vite build"
   },
   "devDependencies": {
     "wrangler": "^4.165.0"
